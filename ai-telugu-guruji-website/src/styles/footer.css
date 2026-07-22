@@ -1,0 +1,36 @@
+.footer{
+  padding:60px 8%;
+  text-align:center;
+  border-top:1px solid rgba(255,255,255,.1);
+  margin-top:80px;
+}
+
+.footer h2{
+  color:#4ade80;
+  margin-bottom:20px;
+}
+
+.footer p{
+  color:#9ca3af;
+  margin-bottom:20px;
+}
+
+.footer-links{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-bottom:30px;
+}
+
+.footer-links a{
+  color:white;
+  transition:.3s;
+}
+
+.footer-links a:hover{
+  color:#4ade80;
+}
+
+.copyright{
+  font-size:14px;
+}
